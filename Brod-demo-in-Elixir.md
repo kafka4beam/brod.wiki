@@ -1,3 +1,5 @@
+Original page author: @sdball.
+
 Assuming you have kafka running on localhost:9092, and you have topic "brod_demo" with at least 2 partitions (for demo purposes).
 
 Create a new elixir project:
