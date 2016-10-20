@@ -32,7 +32,7 @@ defmodule BrodDemo do
   end
 end
 
-## The brod_grou_subscriber behaviour implementation.
+## The brod_group_subscriber implementation.
 defmodule BrodDemoSubscriber do
   @behaviour :brod_group_subscriber
   require Logger
