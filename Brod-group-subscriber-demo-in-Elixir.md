@@ -14,7 +14,7 @@ Add brod in dependencies in mix.exs:
 
 Add lib/brod_demo.ex:
 
-```
+```elixir
 defmodule BrodDemo do
   @kafka_hosts [localhost: 9092]
   @topic "brod-demo-group-subscriber-koc"
