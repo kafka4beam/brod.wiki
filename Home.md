@@ -4,7 +4,7 @@
 ![](https://cloud.githubusercontent.com/assets/164324/19621338/0b53ccbe-9890-11e6-9142-432a3a87bcc7.jpg)
 
 # Consumers
-`brod_consumer` is essentially a poller, constantly asking for more data from the partition leader.
+`brod_consumer` is essentially a poller, constantly asking for more data from the kafka node which is a leader for the given partition.
 
 By subscribing to `brod_consumer` a process should receive the polled message sets (not individual messages) into its mailbox.
 
@@ -19,7 +19,7 @@ Below diagrams illustrate how subscriber processes might be organised
 
 This gives the best flexibility as the per-partition subscribers work directly with per-partition pollers.
 
-The messages are delivered to subscribers in message sets, not individual messages, (however the subscribers are allowed to ack individual offsets).
+The messages are delivered to subscribers in message sets (batches), not individual messages, (however the subscribers are allowed to ack individual offsets).
 
 ## Topic subscriber (`brod_topic_subscriber`)
 ![](https://cloud.githubusercontent.com/assets/164324/19621951/41e1d75e-989e-11e6-9bc2-49fe814d3020.jpg)
