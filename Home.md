@@ -4,11 +4,11 @@
 
 ## User's per-partition subscriber
 
-![](https://cloud.githubusercontent.com/assets/164324/19621567/bdda9b98-9894-11e6-9c67-545a79f168fa.jpg)
+![](https://cloud.githubusercontent.com/assets/164324/19621677/5e469350-9897-11e6-8c8e-8a6a4f723f73.jpg)
 
 ## bord_topic_subscriber
-![](https://cloud.githubusercontent.com/assets/164324/19621561/b05fb296-9894-11e6-9a7c-2171c4879180.jpg)
+![](https://cloud.githubusercontent.com/assets/164324/19621697/c5161614-9897-11e6-9452-4dc80bfcd634.jpg)
 
 ## brod_group_subscriber
 
-![](https://cloud.githubusercontent.com/assets/164324/19621559/a8e07bcc-9894-11e6-8083-1413885f9ce2.jpg)
+![](https://cloud.githubusercontent.com/assets/164324/19621707/02e19180-9898-11e6-9b05-00f39158eeef.jpg)
