@@ -14,7 +14,7 @@ For maximum flexibility, an application may implement its own per-partition subs
 
 Below diagrams illustrate how subscriber processes might be organised
 
-## User's per-partition subscriber
+## Partition subscriber
 ![](https://cloud.githubusercontent.com/assets/164324/19621677/5e469350-9897-11e6-8c8e-8a6a4f723f73.jpg)
 
 This gives the best flexibility as the per-partition subscribers work directly with per-partition pollers.
