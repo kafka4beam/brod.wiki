@@ -9,7 +9,7 @@ Create a new elixir project:
 Add brod in dependencies in mix.exs:
 
     defp deps do
-      [{:brod, "~> 2.2"}]
+      [{:brod, "~> 2.3"}]
     end
 
 Add lib/brod_demo.ex:
