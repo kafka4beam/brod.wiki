@@ -1,4 +1,4 @@
-# Setup the test-bed
+# Setup the test-bed (verified version: 3.2.1)
 Follow the steps here: http://docs.confluent.io/current/cp-docker-images/docs/tutorials/clustered-deployment-sasl.html to bring up kerberos, zookeeper, and kafka cluster.
 
 # Create brod SSL certificate
@@ -13,7 +13,10 @@ openssl x509 -req -CA snakeoil-ca-1.crt -CAkey snakeoil-ca-1.key -in brod.csr -o
 # work directory: cp-docker-images/examples/kafka-cluster-sasl/secrets
 docker exec -it kerberos kadmin.local -q "addprinc -randkey brod/quickstart.confluent.io@TEST.CONFLUENT.IO"
 docker exec -it kerberos kadmin.local -q "ktadd -norandkey -k /tmp/keytab/brod.keytab brod/quickstart.confluent.io@TEST.CONFLUENT.IO"
+# IMPORTANT: make a copy of this file before change owner
+# i.e. not to share this file with kerberos docker container
 sudo cp brod.keytab /tmp/brod.keytab
+# Make sure the current user can read this file
 sudo chown $(stat -c "%U:%G" .) /tmp/brod.keytab
 ```
 
