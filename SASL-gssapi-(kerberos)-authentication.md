@@ -1,3 +1,6 @@
+NOTE: here is a more up to date version example https://github.com/kafka4beam/brod_gssapi/pull/6
+
+
 # Setup the test-bed (verified version: 3.2.1)
 Follow the steps here: http://docs.confluent.io/current/cp-docker-images/docs/tutorials/clustered-deployment-sasl.html to bring up kerberos, zookeeper, and kafka cluster.
 
